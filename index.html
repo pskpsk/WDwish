@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Happy Women's Day</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="phone-container">
+      <canvas id="goldParticles"></canvas>
+      <!-- Entry Screen -->
+      <div id="entryScreen" class="entry-screen">
+        <div class="entry-card">
+          <button class="img-btn" onclick="enterPage()">
+            <img src="btn.png" alt="Start">
+          </button>
+        </div>
+      </div>
+      <!-- Background Music -->
+      <audio id="bgMusic" loop playsinline>
+        <source src="music.mp3" type="audio/mpeg">
+      </audio>
+      <div class="story" id="mainContent" style="display:none;">
+        <div class="music-toggle" onclick="toggleMusic()" id="musicBtn">🔊</div>
+        <div class="bg"></div>
+        <div class="overlay"></div>
+        <div class="top-text1">WISHING YOU</div>
+        <div class="top-text">HAPPY WOMEN'S DAY</div>
+        <!-- Balloons -->
+        <div class="balloon-area">
+          <div class="balloon pink bal1"></div>
+          <div class="balloon blue bal2"></div>
+          <div class="balloon yellow bal3"></div>
+          <div class="balloon purple bal4"></div>
+          <div class="balloon green bal5"></div>
+        </div>
+        <!-- Photo Area -->
+        <div class="photo-area">
+          <div class="square">
+            <div class="slider" id="squareSlider">
+              <img src="01.jpg" class="active">
+              <img src="03.jpg">
+              <img src="05.jpg">
+              <img src="07.jpg">
+              <img src="09.jpg">
+            </div>
+          </div>
+          <div class="circle">
+            <div class="slider" id="circleSlider">
+              <img src="02.jpg" class="active">
+              <img src="04.jpg">
+              <img src="06.jpg">
+              <img src="08.jpg">
+              <img src="10.jpg">
+            </div>
+          </div>
+        </div>
+        <!-- Bubbles -->
+        <div class="bubble b1"></div>
+        <div class="bubble b2"></div>
+        <div class="bubble b3"></div>
+        <div class="bubble b4"></div>
+        <div class="bubble b5"></div>
+        <div class="bubble b6"></div>
+        <div class="bubble b7"></div>
+        <div class="bubble b8"></div>
+        <div class="bubble b9"></div>
+        <div class="ag"> TO THE WOMEN IN MY LIFE </div>
+        <div class="bottom">
+          <span class="line2"></span>
+          <p2> Your kindness changes lives, your resilience inspires the world, and your love makes my world brighter every single day. </p2>
+          <span class="line2"></span>
+        </div>
+        <!-- Floating Button -->
+        <div class="fab" onclick="celebrate()">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z" />
+          </svg>
+        </div>
+        <!-- Popup -->
+        <div id="popup" class="popup">
+          <div class="popup-card">
+            <h1>With Gratitude</h1>
+            <p class="quote"> "A strong woman stands up for herself. A stronger woman stands up for others." </p>
+            <p> Thank you for your strength, love, and inspiration. May you continue to shine, inspire, and lead with strength and grace. </p>
+            <p class="closing" style="font-size:28px;"> 🌷 Happy Women's Day 🌷 </p>
+            <button onclick="closePopup()">Close</button>
+          </div>
+        </div>
+        <!-- External JS -->
+        <script src="script.js"></script>
+      </div>
+    </div>
+    <canvas id="petals"></canvas>
+  </body>
+</html>
